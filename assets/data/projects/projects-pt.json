@@ -1,23 +1,9 @@
 [
     {
-        "name": "",
-        "description": "",
-        "stacks": ["", ""],
-        "gitHubLink": "",
-        "gif": ""
-    },
-    {
-        "name": "",
-        "description": "",
-        "stacks": ["", ""],
-        "gitHubLink": "",
-        "gif": ""
-    },
-    {
-        "name": "",
-        "description": "",
-        "stacks": ["", ""],
-        "gitHubLink": "",
+        "name": "Site Institucional — Psicóloga Michele Carvalho",
+        "description": "Landing page institucional responsiva (mobile-first) para atendimento psicológico online, com geração dinâmica de mensagem pré-preenchida para WhatsApp no cliente, CI com GitHub Actions e deploy contínuo na Cloudflare Pages (https://psicologamichelecarvalho.com.br).",
+        "stacks": ["HTML5", "CSS3", "JavaScript", "GitHub Actions", "Cloudflare Pages"],
+        "gitHubLink": "https://github.com/henriquejoceli/site-externo-psi",
         "gif": ""
     }
 ]
